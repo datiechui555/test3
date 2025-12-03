@@ -1,0 +1,9 @@
+nanning-traffic-system/
+├── index.html          # 主页面
+├── style.css           # 样式文件
+├── script.js           # 主JavaScript逻辑
+├── three-scene.js      # 3D场景相关代码
+├── assets/             # 资源文件夹（可选）
+│   ├── images/         # 图片资源
+│   └── icons/          # 图标资源
+└── README.md           # 本文档
